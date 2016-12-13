@@ -15,5 +15,5 @@ https://github.com/liquibase/liquibase-gradle-plugin
 https://github.com/stevesaliman/liquibase-workshop
 
 ## Gradle：
-### gradle user guide for version 3.2.1:
+### User guide:
 https://github.com/JordanZhangLele/Material/blob/master/gradle.userguide.3.2.1.pdf
