@@ -10,7 +10,7 @@
     <bean id="..." class="...">
         <!-- collaborators and configuration for this bean go here -->
     </bean>
-    <bean id="..." class="...">
+    <bean id="petStore" class="com.lele.PetStoreService">
         <!-- collaborators and configuration for this bean go here -->
     </bean>
     <!-- more bean definitions go here -->
@@ -21,4 +21,6 @@
 
 <pre><code>ApplicationContext context = 
   new ClassPathXmlApplicationContext(new String[] {"context.xml"});
+PetStoreService service = context.getBean("petStore", PetStoreService.class);
+
 </code></pre>
