@@ -26,3 +26,10 @@ https://github.com/JordanZhangLele/Material/blob/master/spring-framework-referen
 # Third Party Library
 http://mvnrepository.com/
 
+# Design
+### SOLID  
+
+### Terms
+service  
+dao  
+gateway  
