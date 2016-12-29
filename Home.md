@@ -29,7 +29,9 @@ http://mvnrepository.com/
 # Design
 ### SOLID  
 
-### Terms
+### Class Category
 service  
 dao  
 gateway  
+util  
+helper  
