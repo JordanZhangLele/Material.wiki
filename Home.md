@@ -15,7 +15,7 @@ https://github.com/stevesaliman/liquibase-workshop
 
 # Gradle：
 ### User guide:
-https://github.com/JordanZhangLele/Material/blob/master/gradle.userguide.3.2.1.pdf 
+https://github.com/JordanZhangLele/Material/blob/master/gradle.userguide.3.2.1.pdf  
 [[Gradle Notes](Gradle Notes)]
 
 # Spring：
