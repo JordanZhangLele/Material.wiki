@@ -41,4 +41,7 @@ BeanFactory
 ApplicationContext  
 --ClassPathXmlApplicationContext   
 --FileSystemXmlApplicationContext  
-## Examples
+## Configuration examples
+[Spring-XML-based](Spring-XML-based)
+[Spring-Annotation-based](Spring-Annotation-based)
+[Spring-Java-based](Spring-Java-based)
