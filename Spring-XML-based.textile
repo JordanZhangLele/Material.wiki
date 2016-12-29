@@ -28,3 +28,14 @@ PetStoreService service = context.getBean("petStore", PetStoreService.class);
 *Tips*
 <pre><code><alias name="fromName" alias="toName"/></code></pre>
 <pre><code><bean name="innerClass1" class="com.lele.PetStoreService$Pet"/></code></pre>
+<pre><code><bean id="clientService"
+    class="examples.ClientService"
+    factory-method="createInstance"/>
+public class ClientService {
+    private static ClientService clientService = new ClientService();
+    private ClientService() {}
+    public static ClientService createInstance() {
+        return clientService;
+    }
+}
+</code></pre>
