@@ -54,6 +54,5 @@ public class DefaultServiceLocator {
 </code></pre>
 <pre><code>
 <bean id="dependencyInjectionTest" class="com.lele.InjectionTest">
-  
 </bean>
 </code></pre>
