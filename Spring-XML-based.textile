@@ -60,4 +60,14 @@ public class DefaultServiceLocator {
 </bean>
 </code></pre>
 
-xxxxx
+<pre><code><bean id="mappings"
+    class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+    <!-- typed as a java.util.Properties -->
+    <property name="properties">
+        <value>
+            jdbc.driver.className=com.mysql.jdbc.Driver
+            jdbc.url=jdbc:mysql://localhost:3306/mydb
+        </value>
+    </property>
+</bean>
+</code></pre>
