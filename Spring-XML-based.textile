@@ -52,3 +52,10 @@ public class DefaultServiceLocator {
     }
 }
 </code></pre>
+<pre><code><bean id="dependencyInjectionTest" class="com.lele.InjectionTest">
+  <constructor-arg ref="bean1"/>
+  <constructor-arg value="value1"/>
+  <property name="field1" ref="bean2"/>
+  <property name="field2" value="value2"/>
+</bean>
+</code></pre>
