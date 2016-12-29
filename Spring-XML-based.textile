@@ -58,4 +58,5 @@ public class DefaultServiceLocator {
   <property name="field1" ref="bean2"/>
   <property name="field2" value="value2"/>
 </bean>
+
 </code></pre>
