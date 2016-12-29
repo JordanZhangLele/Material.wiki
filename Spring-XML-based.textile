@@ -24,3 +24,6 @@
 PetStoreService service = context.getBean("petStore", PetStoreService.class);
 
 </code></pre>
+
+* Tips *
+<pre><code><alias name="fromName" alias="toName"/></code></pre>
