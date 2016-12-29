@@ -40,3 +40,19 @@ public class ClientService {
     }
 }
 </code></pre>
+<pre><code><!-- the factory bean, which contains a method called createInstance() -->
+<bean id="serviceLocator" class="examples.DefaultServiceLocator">
+    <!-- inject any dependencies required by this locator bean -->
+</bean>
+<!-- the bean to be created via the factory bean -->
+<bean id="clientService"
+    factory-bean="serviceLocator"
+    factory-method="createClientServiceInstance"/>
+public class DefaultServiceLocator {
+    private static ClientService clientService = new ClientServiceImpl();
+    private DefaultServiceLocator() {}
+    public ClientService createClientServiceInstance() {
+        return clientService;
+    }
+}
+</code></pre>
