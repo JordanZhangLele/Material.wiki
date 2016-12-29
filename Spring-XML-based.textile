@@ -71,3 +71,14 @@ public class DefaultServiceLocator {
     </property>
 </bean>
 </code></pre>
+
+<pre><code><bean id="outer" class="...">
+    <!-- instead of using a reference to a target bean, simply define the target bean inline -->
+    <property name="target">
+        <bean class="com.example.Person"> <!-- this is the inner bean -->
+            <property name="name" value="Fiona Apple"/>
+            <property name="age" value="25"/>
+        </bean>
+    </property>
+</bean>
+</code></pre>
