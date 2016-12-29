@@ -52,15 +52,12 @@ public class DefaultServiceLocator {
     }
 }
 </code></pre>
-<pre><code><beans xmlns="http://www.springframework.org/schema/beans"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://www.springframework.org/schema/beans
-        http://www.springframework.org/schema/beans/spring-beans.xsd">
-    <bean id="dependencyInjectionTest" class="com.lele.InjectionTest">
+<pre><code><bean id="dependencyInjectionTest" class="com.lele.InjectionTest">
       <constructor-arg ref="bean1"/>
       <constructor-arg value="value1"/>
       <property name="field1" ref="bean2"/>
       <property name="field2" value="value2"/>
     </bean>
-</beans>
 </code></pre>
+
+xxxxx
