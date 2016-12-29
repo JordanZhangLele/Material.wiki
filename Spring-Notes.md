@@ -32,12 +32,13 @@ spring-webmvc-portlet
 spring-test  
 
 # IoC Container
-### packages
+## Packages
 org.springframework.beans  
 org.springframework.context 
 
-### interfaces
+## Interfaces/Implementation
 BeanFactory  
 ApplicationContext  
 --ClassPathXmlApplicationContext   
---FileSystemXmlApplicationContext
+--FileSystemXmlApplicationContext  
+## Examples
