@@ -18,5 +18,6 @@
 *APP.java*
 
 <pre><code>
-ApplicationContext context = new ClassPathXmlApplicationContext(new String[] {"config.xml"});
+ApplicationContext context = 
+  new ClassPathXmlApplicationContext(new String[] {"config.xml"});
 </code></pre>
