@@ -27,3 +27,4 @@ PetStoreService service = context.getBean("petStore", PetStoreService.class);
 
 *Tips*
 <pre><code><alias name="fromName" alias="toName"/></code></pre>
+<pre><code><bean name="innerClass1" class="com.lele.PetStoreService$Pet"/></code></pre>
