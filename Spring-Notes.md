@@ -33,11 +33,11 @@ spring-test
 
 # IoC Container
 ### packages
-org.springframework.beans
+org.springframework.beans  
 org.springframework.context 
 
 ### interfaces
 BeanFactory  
 ApplicationContext  
---ClassPathXmlApplicationContext
+--ClassPathXmlApplicationContext   
 --FileSystemXmlApplicationContext
