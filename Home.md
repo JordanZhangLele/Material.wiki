@@ -29,9 +29,12 @@ http://mvnrepository.com/
 # Design
 ### SOLID  
 
-### Class Category
-service  
-dao  
-gateway  
-util  
-helper  
+### Class naming conventions
+XxxService  
+XxxDao  
+XxxGateway  
+XxxUtil  
+XxxHelper  
+XxxManager  
+XxxController  
+  
