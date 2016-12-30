@@ -146,5 +146,12 @@ public class DefaultServiceLocator {
     </bean>
     <bean name="p-namespace" class="com.example.ExampleBean"
         p:email="foo@bar.com"/>
+    <bean name="john-modern"
+        class="com.example.Person"
+        p:name="John Doe"
+        p:spouse-ref="jane"/>
+    <bean name="jane" class="com.example.Person">
+        <property name="name" value="Jane Doe"/>
+    </bean>
 </beans>
 </code></pre>
