@@ -190,3 +190,7 @@ public class DefaultServiceLocator {
     <!-- no beans will be pre-instantiated... -->
 </beans>
 </code></pre>
+<pre><code><bean autowire="byName" class="com.lele.ClassA"/>
+<bean name="name" class="com.lele.ClassB/>
+<bean autowire-candidate="false" class="com.lele.ClassC"/>
+</code></pre>
